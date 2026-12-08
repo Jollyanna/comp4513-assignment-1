@@ -13,9 +13,9 @@ const app = express();
 const cors = require('cors');
 const router = require("./art-router.js");
 
-// added for assignment 2
+// added for assignment 2; guided by: https://dev.to/blogs_world/how-to-fix-cors-errors-in-react-the-practical-guide-with-real-solutions-33p9
 app.use(cors({
-    origin: ["http://localhost:5173", "http://localhost:4173"], // may need to adjust for final url
+    origin: ["http://localhost:5173", "http://localhost:4173", "https://jollyanna.github.io/moonlit-museum/"],
     credentials: true
 }));
 
