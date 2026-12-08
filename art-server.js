@@ -15,7 +15,7 @@ const router = require("./art-router.js");
 
 // added for assignment 2
 app.use(cors({
-    origin: "http://localhost:5173", // may need to adjust for final url
+    origin: ["http://localhost:5173", "http://localhost:4173"], // may need to adjust for final url
     credentials: true
 }));
 
